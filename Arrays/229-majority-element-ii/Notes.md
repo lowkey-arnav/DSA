@@ -1,1 +1,0 @@
-<h2>majority-element-ii Notes</h2><hr>[ Time taken: 42m 2s ]
